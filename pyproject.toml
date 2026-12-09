@@ -1,0 +1,24 @@
+[project]
+name = "building-ai-chatbot-with-langgraph"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "harinath6614", email = "harinath.kota2005@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "langchain>=1.5.3",
+    "langchain-groq>=1.2.1",
+    "langgraph>=1.3.0",
+    "langsmith>=0.16.10",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+building-ai-chatbot-with-langgraph = "building_ai_chatbot_with_langgraph:main"
+
+[build-system]
+requires = ["uv_build>=0.12.12,<0.13.0"]
+build-backend = "uv_build"
